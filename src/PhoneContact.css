@@ -1,0 +1,82 @@
+.phoneContact {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 999;
+  animation: fadeIn 0.3s ease-in;
+}
+
+.phoneContact__container {
+  background: linear-gradient(135deg, #006233 0%, #c1272d 100%);
+  padding: 12px 20px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.phoneContact__container:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.4);
+}
+
+.phoneContact__icon {
+  color: white;
+  margin-right: 8px;
+  font-size: 24px !important;
+  animation: pulse 2s infinite;
+}
+
+.phoneContact__number {
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  letter-spacing: 0.5px;
+}
+
+.phoneContact__number:hover {
+  text-decoration: underline;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .phoneContact {
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .phoneContact__container {
+    padding: 10px 16px;
+  }
+
+  .phoneContact__icon {
+    font-size: 20px !important;
+  }
+
+  .phoneContact__number {
+    font-size: 14px;
+  }
+}
