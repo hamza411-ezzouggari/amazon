@@ -5,6 +5,7 @@ import { BrowserRouter as Router, Switch, Route, Link } from "react-router-dom";
 import Home from "./Home";
 import Checkout from "./Checkout";
 import LoginPage from "./LoginPage";
+import NumberMarocain from "./NumberMarocain";
 import { useStateValue } from "./StateProvider";
 import { auth } from "./Firebase";
 function App() {
@@ -41,6 +42,10 @@ function App() {
           </Route>
           <Route path="/login">
             <LoginPage />
+          </Route>
+          <Route path="/number-marocain">
+            <Header />
+            <NumberMarocain />
           </Route>
         </Switch>
       </div>

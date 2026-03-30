@@ -52,6 +52,13 @@ function Header() {
             <span className="header__optionLineTwo">Prime</span>
           </div>
         </Link>
+        {/*Number Marocain link*/}
+        <Link to="/number-marocain" className="header__link">
+          <div className="header_option">
+            <span className="header__optionLineOne">Number</span>
+            <span className="header__optionLineTwo">Marocain</span>
+          </div>
+        </Link>
         {/*4 links*/}
         <Link to="/checkout" className="header__link">
           <div className="header__optionBasket">
