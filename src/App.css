@@ -53,8 +53,22 @@ body {
 }
 .header__optionBasket {
   display: flex;
+  position: relative;
 }
 .header_basketCount {
-  margin-left: 10px;
-  margin-right: 10px;
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #ff9900;
+  color: #131921;
+  font-weight: 700;
+  border-radius: 50%;
+  min-width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  font-size: 12px;
+  line-height: 1;
 }
