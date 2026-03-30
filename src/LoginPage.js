@@ -6,6 +6,7 @@ function LoginPage() {
   const history = useHistory();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
+  const [phoneNumber, setPhoneNumber] = useState("");
 
   const login = (e) => {
     e.preventDefault();
@@ -50,6 +51,14 @@ function LoginPage() {
             value={password}
             onChange={(event) => setPassword(event.target.value)}
             type="password"
+          />
+          <h5>Phone Number (Morocco)</h5>
+          <input
+            value={phoneNumber}
+            onChange={(event) => setPhoneNumber(event.target.value)}
+            type="tel"
+            placeholder="+212 6XX XXX XXX"
+            className="login__phoneInput"
           />
           <button onClick={login} type="submit" className="login__signInButton">
             Sign In
